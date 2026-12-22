@@ -1,0 +1,6 @@
+[submodule "tenbo-design"]
+	path = tenbo-design
+	url = https://github.com/sabotage-cla6/tenbo-design
+[submodule "tenbo-dev"]
+	path = tenbo-dev
+	url = https://github.com/sabotage-cla6/tenbo-dev
